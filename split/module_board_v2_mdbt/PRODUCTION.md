@@ -2,7 +2,7 @@
 
 - `module_board_v2.kicad_pcb` / `.kicad_pro`: 完成基板（KiCad 8.0.9）
 - `gerber/` + `module_board_v2_gerber.zip`: ガーバー一式（4層、Protel拡張子）とドリル（PTH/NPTH別ファイル）
-- `stencil/`: 合体ステンシル用ガーバー（300×300mm に36セット面付け、詳細は stencil/README.md）
+- `stencil/`: 合体ステンシル用ガーバー（380×280mm 標準サイズに40セット面付け、詳細は stencil/README.md）
 - `BOM.md`: 確定部品表
 - `TRANSFORM_PLAN.md`: v1 からの変換・配線・監査の記録
 
